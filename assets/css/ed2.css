@@ -161,5 +161,21 @@ details p{padding:0 22px 20px;color:var(--cinza)}
 @media (prefers-reduced-motion:reduce){.js .sobe{opacity:1;transform:none;transition:none}}
 .planos .plano:nth-child(3) .preco{font-size:34px}
 .hero-grade{grid-template-columns:1fr 1fr}
+@media (max-width:980px){.hero-grade{grid-template-columns:1fr}}
 .hero-foto{width:min(640px,112%);margin-right:-4%}
 @media (max-width:980px){.hero-foto{width:min(380px,80vw);margin-right:0}}
+
+/* fontes no próprio site */
+@font-face{font-family:"Archivo";font-style:normal;font-weight:500 900;font-stretch:75% 125%;font-display:swap;src:url(/assets/fontes/archivo.woff2) format("woff2")}
+@font-face{font-family:"Hanken Grotesk";font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/fontes/hanken.woff2) format("woff2")}
+
+/* aviso de cookies: Recusar e Aceitar com o mesmo peso */
+.cookies{position:fixed;z-index:70;left:20px;bottom:20px;width:min(420px,calc(100% - 100px));background:#fff;color:var(--tinta);border:1px solid var(--borda);border-radius:18px;padding:18px 20px;box-shadow:0 24px 50px -16px rgba(11,37,69,.45);font-size:14.5px;line-height:1.45}
+.cookies[hidden]{display:none}
+.cookies a{color:var(--azul);font-weight:700}
+.cookies div{display:flex;gap:10px;margin-top:14px}
+.cookies button{flex:1;min-height:44px;border-radius:12px;border:2px solid var(--navy);background:#fff;color:var(--navy);font:800 15px var(--tit);cursor:pointer}
+.cookies button:hover{background:var(--navy);color:#fff}
+@media (max-width:520px){.cookies{left:12px;bottom:12px;width:calc(100% - 96px);padding:14px}}
+
+.doc a.btn{color:#fff}
