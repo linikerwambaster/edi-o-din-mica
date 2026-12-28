@@ -27,7 +27,7 @@
   })();
   try { if (origem) sessionStorage.setItem("ed-origem", origem); else origem = sessionStorage.getItem("ed-origem") || ""; } catch (e) {}
   var onde = origem ? "pelo " + origem : "pelo site";
-  $$("a[href^='https://wa.me/']").forEach(function (a) {
+  if (origem) $$("a[href^='https://wa.me/']").forEach(function (a) {
     var u = new URL(a.href), t = u.searchParams.get("text") || "";
     t = t.replace(/Vim pelo site/i, "Vim " + onde + " no site");
     if (t.indexOf("Vim ") === -1) t = t.replace(/^(Olá[^!]*!)/, "$1 Vim " + onde + ".");
